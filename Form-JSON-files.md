@@ -23,6 +23,7 @@ Each form field is described as an object of the following structure
   "label": String, // the label text of the field, visible to the user on the form
   "type": String, // valid HTML5 form field type OR "html" which allows arbitrary html to be displayed (enter HTML in value field)
   "value": String, // default value of the field
+  "options": [{"value": String, "label": String}], // for option fields and radio buttons
   "validators": [] // (optional) array of validator objects
 }
 ```
