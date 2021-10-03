@@ -47,6 +47,7 @@ Here is the `templates/form.html` file that ships with smoothforms:
 
   <style type="text/css">
     {{ form_css }}
+    {{ honeypot_css }}
   </style>
 
 </head>
