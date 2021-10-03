@@ -15,7 +15,7 @@ A form saved as `forms/<formname>.json` will be available in the url `/<formname
 }
 ```
 
-Each form field is described as an object of the following structure
+Each form field is described as an object of the following structure. See the documentation for [form fields](https://github.com/tommikarkkainen/smoothforms/wiki/Form-fields) for more information.
 
 ```
 {
